@@ -1,7 +1,7 @@
 <h1 align="center">Minor Castillo Loria</h1>
 
 <p align="center">
-Estudiante de Ingeniería en Sistemas de Información — Universidad Nacional de Costa Rica (UNA)
+Information Systems Engineering Student — Universidad Nacional de Costa Rica (UNA)
 </p>
 
 <p align="center">
@@ -11,46 +11,51 @@ Estudiante de Ingeniería en Sistemas de Información — Universidad Nacional d
   <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat&logo=terraform&logoColor=white" />
   <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white" />
   <img src="https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" />
 </p>
-
-
 
 ---
 
 ## ☕ Java
 
-| Proyecto | Descripción |
+| Project | Description |
 |---|---|
-| [SistemaReservaRecursos](https://github.com/MinorCL/SistemaReservaRecursos) | Sistema de reserva de recursos en Java 17 + Swing (MVC), persistencia en XML, reportes PDF, extracción de datos con IA (Gemini) y pruebas JUnit 5 (unitarias + integración). |
-| [SistemaReservaRecursos-P2](https://github.com/MinorCL/SistemaReservaRecursos-P2) | Segunda entrega del sistema de reserva de recursos en Java + Swing (MVC). *(Ajustá esta descripción con lo nuevo que agregó el P2.)* |
+| [SistemaReservaRecursos](https://github.com/MinorCL/SistemaReservaRecursos) | Resource reservation system in Java 17 + Swing (MVC) with XML persistence, PDF reporting, AI data extraction (Gemini), and JUnit 5 unit and integration tests. |
+| [SistemaReservaRecursos-P2](https://github.com/MinorCL/SistemaReservaRecursos-P2) | Second milestone of the Java + Swing (MVC) resource reservation system. *(Update this description with the new features added in P2.)* |
 
 ## 🐍 Python
 
-| Proyecto | Descripción |
+| Project | Description |
 |---|---|
-| [Proyecto_DatosV2](https://github.com/MinorCL/Proyecto_DatosV2) *(Courier Quest)* | Videojuego de gestión de entregas en Pygame: clima con cadena de Markov, resistencia/reputación, persistencia y un jugador CPU con IA en 3 niveles (Random Walk, Greedy heurístico, A*). |
-| [Framework_AgentesIA](https://github.com/MinorCL/Framework_AgentesIA) | Sistema Multiagente en Streamlit para Machine Learning: agentes de EDA, Clustering, Clasificación y Regresión coordinados por un Agente General, con benchmarking automático. |
+| [Proyecto_DatosV2](https://github.com/MinorCL/Proyecto_DatosV2) *(Courier Quest)* | Delivery management game in Pygame featuring Markov-chain weather, stamina/reputation mechanics, persistence, and a 3-tier AI CPU player (Random Walk, heuristic Greedy, A*). |
+| [Framework_AgentesIA](https://github.com/MinorCL/Framework_AgentesIA) | Multi-agent machine learning system in Streamlit with EDA, Clustering, Classification, and Regression agents coordinated by a General Agent, including automated benchmarking. |
 
 ## ⚙️ C / C++
 
-| Proyecto | Descripción |
+| Project | Description |
 |---|---|
-| [Proyecto2-P1](https://github.com/MinorCL/Proyecto2-P1) | Sistema de reservas de vuelos orientado a objetos, con listas enlazadas propias (patrón Nodo/Container) y arquitectura MVC. |
-| [Progra1_P1](https://github.com/MinorCL/Progra1_P1) | Sistema de gestión de exámenes: banco de preguntas, control de reutilización y arreglos dinámicos implementados manualmente. |
-| [SistemaGestionNomina_PrograII](https://github.com/MinorCL/SistemaGestionNomina_PrograII) | Cálculo de planillas aplicando los patrones Builder, Factory, Adapter y Composite. |
-| [SistemaBancario_PrograII](https://github.com/MinorCL/SistemaBancario_PrograII) | Gestión de cuentas bancarias y préstamos con persistencia binaria propia (sin librerías externas de serialización). |
+| [Proyecto2-P1](https://github.com/MinorCL/Proyecto2-P1) | Object-oriented flight reservation system with custom linked lists (Node/Container pattern) and MVC architecture. |
+| [Progra1_P1](https://github.com/MinorCL/Progra1_P1) | Exam management system with a question bank, reuse tracking, and manually implemented dynamic arrays. |
+| [SistemaGestionNomina_PrograII](https://github.com/MinorCL/SistemaGestionNomina_PrograII) | Payroll calculation engine applying Builder, Factory, Adapter, and Composite design patterns. |
+| [SistemaBancario_PrograII](https://github.com/MinorCL/SistemaBancario_PrograII) | Banking account and loan management with custom binary persistence (no external serialization libraries). |
 
-## 🌐 Redes / DevOps
+## 🌐 Networking / DevOps
 
-| Proyecto | Descripción |
+| Project | Description |
 |---|---|
-| [Redes_Terraform_Ansible](https://github.com/MinorCL/Redes_Terraform_Ansible) | Infraestructura como código: 2 VMs Linux en Azure detrás de un Load Balancer, configuradas con Ansible (NGINX + HTTPS vía Let's Encrypt). |
+| [Redes_Terraform_Ansible](https://github.com/MinorCL/Redes_Terraform_Ansible) | Infrastructure as Code: 2 Linux VMs on Azure behind a Load Balancer, provisioned with Ansible (NGINX + HTTPS via Let's Encrypt). |
+
+## 🛡️ Cybersecurity
+
+| Project | Description |
+|---|---|
+| [ice-honeypot-pentest-lab](https://github.com/MinorCL/ice-honeypot-pentest-lab) | Sanitized ethical hacking lab report and per-block writeups on an authorized OWASP BWA (`owaspbwa`) honeypot via OpenVPN (Nmap, Metasploit/Tomcat RCE, SMB enumeration, SQLi, Command Injection, Upload, XSS, and remediation checklist). |
 
 ---
 
-### 📫 Contacto
+### 📫 Contact
 
-- Correo: castilloloria06@gmail.com
+- Email: castilloloria06@gmail.com
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=MinorCL&show_icons=true&theme=default&hide_title=true" />
