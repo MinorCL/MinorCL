@@ -57,6 +57,4 @@ Information Systems Engineering Student — Universidad Nacional de Costa Rica (
 
 - Email: castilloloria06@gmail.com
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MinorCL&show_icons=true&theme=default&hide_title=true" />
 </p>
