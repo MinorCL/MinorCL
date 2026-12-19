@@ -43,8 +43,7 @@ Information Systems Engineering Student — Universidad Nacional de Costa Rica (
 
 | Project | Description |
 |---|---|
-| [Redes_Terraform_Ansible](https://github.com/MinorCL/Redes_Terraform_Ansible) | Infrastructure as Code: 2 Linux VMs on Azure behind a Load Balancer, provisioned with Ansible (NGINX + HTTPS via Let's Encrypt). |
-
+| [Redes_Terraform_Ansible](https://github.com/MinorCL/Redes_Terraform_Ansible) | Infrastructure as Code (EIF-208, UNA): Terraform (`azurerm`, NSG, outputs, auto-generated Ansible inventory) + Ansible (NGINX, Let's Encrypt TLS, UFW) for two Ubuntu 22.04 VMs on Azure; lab torn down after grading. |
 ## 🛡️ Cybersecurity
 
 | Project | Description |
