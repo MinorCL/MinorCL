@@ -21,7 +21,7 @@ Information Systems Engineering Student — Universidad Nacional de Costa Rica (
 | Project | Description |
 |---|---|
 | [SistemaReservaRecursos](https://github.com/MinorCL/SistemaReservaRecursos) | Resource reservation system in Java 17 + Swing (MVC) with XML persistence, PDF reporting, AI data extraction (Gemini), and JUnit 5 unit and integration tests. |
-| [SistemaReservaRecursos-P2](https://github.com/MinorCL/SistemaReservaRecursos-P2) | Second milestone of the Java + Swing (MVC) resource reservation system. *(Update this description with the new features added in P2.)* |
+| [SistemaReservaRecursos-P2](https://github.com/MinorCL/SistemaReservaRecursos-P2) | Distributed client-server version in Java 17 + Swing (MVC) using TCP sockets, multithreading, Proxy pattern, Oracle DB persistence, real-time async alerts, and JUnit 5 unit/integration tests. |
 
 ## 🐍 Python
 
